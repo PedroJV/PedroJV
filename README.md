@@ -1,4 +1,4 @@
-# Hi, I'm Pedro 👋 | Hola, soy Pedro 👋
+# Hi, I'm Pedro 
 
 **Data & Business Analyst | BI Developer | Gold Coast, Australia**
 
